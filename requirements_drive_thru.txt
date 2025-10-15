@@ -1,0 +1,51 @@
+# GhostVoice Drive-Thru AI Assistant - Requirements
+
+# Core web framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+websockets==12.0
+
+# HTTP client
+httpx==0.25.1
+
+# Audio processing
+sounddevice==0.4.6
+numpy==1.24.3
+
+# Data processing
+pydantic==2.4.2
+
+# Async support
+asyncio-mqtt==0.13.0
+
+# Testing (optional)
+pytest==7.4.2
+pytest-asyncio==0.21.1
+
+# Development tools (optional)
+black==23.9.1
+flake8==6.1.0
+
+# Production deployment (optional)
+gunicorn==21.2.0
+supervisor==4.2.5
+
+# Database integration (if needed for production)
+# sqlalchemy==2.0.21
+# alembic==1.12.0
+# psycopg2-binary==2.9.7
+
+# Redis for session management (if needed)
+# redis==5.0.1
+
+# Production monitoring (if needed)
+# prometheus-client==0.17.1
+
+# Real POS system integrations (add as needed)
+# square-python-sdk==30.0.0.20231115
+# toasttab-python-sdk  # (fictional - would be actual SDK)
+
+# Real STT/TTS providers (add as needed)  
+# openai==1.3.5
+# elevenlabs==0.2.26
+# deepgram-sdk==3.1.1
